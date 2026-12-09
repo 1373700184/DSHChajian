@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "title": { "en": "dsh-subagent", "zh": "dsh-subagent 索引" },
+  "plugins": [
+    {
+      "name": "dsh-subagent",
+      "title": { "en": "Subagent Backends", "zh": "自由子代理" },
+      "description": {
+        "en": "Register external CLIs (Qoder, QoderCN, Codex, Claude, OpenCode, Pi, CodeBuddy) as DSH subagent providers, with model failover, live progress and crash recovery.",
+        "zh": "把本机已登录的外部 CLI(Qoder/QoderCN/Codex/Claude/OpenCode/Pi/CodeBuddy)注册成 DSH 子代理后端, 支持模型故障转移、实时进度、额度显示与崩溃恢复。"
+      },
+      "icon": "icons/dsh-subagent.svg",
+      "author": "1373700184",
+      "homepage": "https://github.com/1373700184/dsh-subagent#readme",
+      "repository": { "url": "https://github.com/1373700184/dsh-subagent" },
+      "versions": [
+        {
+          "version": "1.1.12",
+          "publishTimestamp": 1793948982,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/1373700184/dsh-subagent",
+            "commit": "9076af68835ce3b17ea452e173f0bae2388d576a"
+          },
+          "engines": { "dsh": ">=0.2.1-rc.2 <0.3.0" }
+        }
+      ]
+    }
+  ]
+}

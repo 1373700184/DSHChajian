@@ -1,0 +1,3 @@
+- insert:
+  - id: uia-automation
+    name: './src/index.ts'
